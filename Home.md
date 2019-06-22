@@ -1,4 +1,4 @@
 Welcome to the ssr_tools wiki!
 
 
-客户端使用说明：https://github.com/YeYoot/ssr_tools/wiki/%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E
+客户端使用说明：https://github.com/YeYoot/ssr_tools/wiki/client_guide
