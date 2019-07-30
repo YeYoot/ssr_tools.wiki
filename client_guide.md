@@ -14,11 +14,11 @@ https://github.com/YeYoot/ssr_tools/blob/master/client_guide/Android.md
 https://github.com/YeYoot/ssr_tools/blob/master/client_guide/Windows.md
 
 
-## Mac（待补充）
+## Mac
 https://github.com/YeYoot/ssr_tools/blob/master/client_guide/Mac.md
 
 
-## linux（待补充）
-https://github.com/YeYoot/ssr_tools/blob/master/client_guide/linux.md
+## Linux
+https://github.com/YeYoot/ssr_tools/blob/master/client_guide/Linux.md
 
 
