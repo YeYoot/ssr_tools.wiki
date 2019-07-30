@@ -1,4 +1,4 @@
-# 客户端使用说明
+# ssr客户端使用教程
 
 支持操作系统：IOS，Android，Windows，Mac，Linux
 
