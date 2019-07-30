@@ -7,10 +7,18 @@ https://github.com/YeYoot/ssr_tools/blob/master/client_guide/IOS.md
 
 
 ## Android
+https://github.com/YeYoot/ssr_tools/blob/master/client_guide/Android.md
+
 
 ## Windows
+https://github.com/YeYoot/ssr_tools/blob/master/client_guide/Windows.md
+
 
 ## Mac
+https://github.com/YeYoot/ssr_tools/blob/master/client_guide/Mac.md
+
 
 ## linux
+https://github.com/YeYoot/ssr_tools/blob/master/client_guide/linux.md
+
 
